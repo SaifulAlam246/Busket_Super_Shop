@@ -1,0 +1,47 @@
+<div class="main-text">
+        <h2>Know About us?</h2><br>
+        <div class="text1">
+            <h3>What is The Basket?</h3><br>
+            <p>The Basket is Chittagong’s largest and most convenient superstore which enables you to buy grocery, bakery, fruits & vegetables and other products that you need every day, directly from it's local shop located at 2464/C Zakir Hossain Road, Khulshi, Chittagong. Now The Basket is also offering it’s products via online through your mobile or web browser.</p>
+        </div>
+        <div class="text1">
+            <h3>What kind of products do you sell?</h3><br>
+            <p>You can choose from over 40,000 products spread across various categories such as grocery, bakery, fruits & vegetables, beverages, personal care products, baby care products, pet products and much more.</p>
+        </div>
+        <div class="text1">
+            <h3>What cities and locations do you deliver?</h3><br>
+            <p>kichu kini currently operates it's home delivery services in Chattrogram City Including…</p>
+        </div>
+        <div class="text1">
+            <h3>What is the minimum order value?</h3><br>
+            <p>Minimum order value is 300TK.</p>
+        </div>
+        <div class="text1">
+            <h3>Delivery Charge?</h3><br>
+            <p>we have a minimum order value worth 3000TK to qualify for free delivery. In case you do not reach the limit, 29Tk delivery charge will be levied against that order</p>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+      
+
+
+.main-text{
+    width: 80%;
+    padding-bottom: 2em;
+  }
+  .text1{
+    margin:30px 0px 0px 50px;
+  }
+ h2{
+    margin-top: 50px;
+    margin-left: 50px;
+  }
+
+
